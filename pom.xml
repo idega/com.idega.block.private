@@ -3,7 +3,7 @@
   <parent>
   	<groupId>com.idega.block.egov</groupId>
   	<artifactId>com.idega.block.egov</artifactId>
-  	<version>5.0.0-SNAPSHOT</version>
+  	<version>27</version>
   </parent>  
   
   <groupId>com.idega.block.private</groupId>
@@ -17,43 +17,26 @@
   <description>Parent of all com.idega.block.private group modules</description>
   
   <modules>
-	<module>com.idega.municipality</module>
 	<module>is.idega.idegaweb.egov.nest</module>
 	<module>is.idega.idegaweb.egov.health.directorate</module>
 	<module>is.idega.idegaweb.egov.parking</module>
-	<module>is.idega.idegaweb.egov.musicschool</module>
-	<module>is.idega.idegaweb.egov.gumbo</module>
 	<module>is.idega.idegaweb.egov.impra</module>
 	<module>is.idega.idegaweb.golf</module>
 	<module>is.idega.idegaweb.egov.childcare</module>
-	<module>is.idega.idegaweb.egov.sweatshop</module>
 	<module>is.idega.idegaweb.egov.school</module>
-	<module>is.idega.idegaweb.egov.grub</module>
 	<module>is.idega.idegaweb.egov.schoolmeal</module>
-	<module>is.idega.idegaweb.egov.childcare.rvk</module>
-	<module>is.idega.idegaweb.egov.childcare.linna</module>
-	<module>is.idega.idegaweb.egov.schoolmeal.rvk</module>
 	<module>is.idega.travel</module>
 	<module>is.idega.idegaweb.egov.afterschoolcare.rvk</module>
 	<module>is.idega.idegaweb.egov.course.weighers</module>
 	<module>is.idega.idegaweb.golf.block.login</module>
 	<module>is.idega.idegaweb.golf.block.image</module>
-	<module>is.idega.idegaweb.egov.propertytax</module>
 	<module>is.idega.idegaweb.egov.course.adult</module>
-	<module>is.idega.idegaweb.egov.iptv</module>
-	<module>is.idega.idegaweb.egov.in-sewer-ants</module>
 	<module>is.idega.idegaweb.egov.afterschoolcare</module>
 	<module>is.idega.idegaweb.egov.blueprints</module>
-	<module>is.mentor.vefthjonusta</module>
-  	<module>com.idega.egov.hub</module>
-  	<module>is.idega.idegaweb.egov.reykjavik</module>
   	<module>is.idega.idegaweb.member.isi</module>
-  	<module>is.idega.block.finance</module>
   	<module>is.idega.idegaweb.egov.odr</module>
   	<module>com.idega.golf.api</module>
     <module>is.banking</module>
-  	<module>com.idega.sport.union</module>
-  	<module>is.idega.idegaweb.egov.fsk</module>
   	<module>com.idega.cases.management</module>
   	<module>com.idega.camunda</module>
 	<module>com.idega.egov.dashboard</module>
@@ -76,334 +59,232 @@
 
   <dependencyManagement>
 	<dependencies>
-		<dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>com.idega.municipality</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.nest</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>com.idega.egov.hub</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.impra</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.health.directorate</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.musicschool</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.parking</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.gumbo</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.childcare.linna</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.golf</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-          <groupId>com.idega.block.private</groupId>
-          <artifactId>is.idega.idegaweb.egov.in-sewer-ants</artifactId>
-          <version>5.0.0-SNAPSHOT</version>
-          <type>jar</type>
-        </dependency>
-        <dependency>
-            <groupId>com.idega.block.private</groupId>
-            <artifactId>is.idega.idegaweb.egov.reykjavik</artifactId>
-            <version>5.0.0-SNAPSHOT</version>
-            <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.childcare</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.sweatshop</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.school</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.grub</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.schoolmeal</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.childcare.rvk</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.schoolmeal.rvk</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.travel</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.afterschoolcare.rvk</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.course.weighers</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.golf.block.login</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.golf.block.image</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.propertytax</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.course.adult</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.iptv</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.afterschoolcare</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.egov.blueprints</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.mentor.vefthjonusta</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.idega.idegaweb.member.isi</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
-	    	<artifactId>is.idega.block.finance</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
-	    	<type>jar</type>
-	    </dependency>
-	    <dependency>
-	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>is.idega.idegaweb.egov.odr</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.golf.api</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.private</groupId>
   		  <artifactId>is.banking</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	    	<groupId>com.idega.block.private</groupId>
-	    	<artifactId>com.idega.sport.union</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
-	    	<type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.private</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.fsk</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.cases.management</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 			<groupId>com.idega.block.private</groupId>
 			<artifactId>com.idega.camunda</artifactId>
-			<version>5.0.0-SNAPSHOT</version>
+			<version>${project.version}</version>
 			<type>jar</type>
 		</dependency>
 	    <dependency>
         	<groupId>com.idega.block.private</groupId>
             <artifactId>com.idega.egov.dashboard</artifactId>
-            <version>5.0.0-SNAPSHOT</version>
+            <version>${project.version}</version>
             <type>jar</type>
         </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.member.api</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.kopavogur.parking</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.member.connect.api</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.cloud.process</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.seltjarnarnes.parking</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>is.idega.idegaweb.egov.anr</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.akureyri.parking</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.travel</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>is.idega.science.park.parking</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>is.idega.landspitali.parking</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>is.idega.reykjavik.parking</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.parking.camera</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.recognition</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>is.idega.hafnarfjordur.parking</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	    <dependency>
 	    	<groupId>com.idega.block.private</groupId>
 	    	<artifactId>com.idega.municipal.asset</artifactId>
-	    	<version>5.0.0-SNAPSHOT</version>
+	    	<version>${project.version}</version>
 	    	<type>jar</type>
 	    </dependency>
 	</dependencies>
